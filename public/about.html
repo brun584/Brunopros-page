@@ -1,0 +1,104 @@
+<html>
+    <head>
+        <title>Merlin Class Home</title>
+        <meta name=""
+        <Style>
+        #grid-container {
+            display:grid;
+            grid-template-areas:
+            'n n n n'
+            's m m m'
+            'f f f f'
+            ;
+
+        }
+        #navbar {
+            background-color: blue;
+            grid-area: n;
+            margin: 5px;
+        }
+        #sidemenu {
+            grid-area: s;
+            margin: 5px;
+        }
+        #maincontent {
+            background-color: brown;
+            grid-area: m;
+            margin: 5px;
+        }
+        #footer {
+            background-color: green;
+            grid-area: f;
+            margin: 5px;
+        }
+        #flex-container{
+            display: flex;
+            flex-direction: column;
+            justify-content: space-evenly;
+        }
+        @media screen and (max-width: 768px){
+            #grid-container{
+                display: grid;
+                grid-template-areas:
+                'n n n n'
+                's s s s'
+                'm m m m'
+                'f f f f'
+                ;
+            }
+            #footer{
+                background-color: black;
+            }
+            }
+        }
+        </Style>
+        <link rel="stylesheet" href="../css/style.css"/>
+    </head>
+    <body>
+        <div id="grid-container">
+            <div id="navbar">
+                <nav class="navbar navbar-expand-sm bg-light">
+
+  <div class="container-fluid">
+    <!-- Links -->
+    <ul class="navbar-nav">
+      <li class="nav-item">
+        <a class="nav-link" href="../index.html">Home</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="#">About Us</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="#">Apply Here</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="#">School Outlook</a>
+      </li>
+    </ul>
+  </div>
+
+</nav>
+            </div>
+            <div id="sidemenu">
+                <div id="flex-container">
+                    <div>
+                        <p class="text-center">
+                            <a href="#">Grade</a>
+                        </p>
+                    </div>
+                    <div><p class="text-center">
+                            <a href="#">Attendance</a>
+                        </p></div>
+                    <div><p class="text-center">
+                            <a href="#">Meet Recording</a>
+                        </p></div>
+                    <div><p class="text-center">
+                            <a href="#">Help/Support</a>
+                        </p></div>
+                </div>
+            </div>
+            <div id="maincontent">Main Content</div>
+            <div id="footer">Footer</div>
+        </div>
+    </body>
+</html>
